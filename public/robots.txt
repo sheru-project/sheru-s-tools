@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sherustools.com/sitemap.xml
